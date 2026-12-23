@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>So'rovnoma</title>
+</head>
+<body style="font-family: sans-serif; text-align: center; padding: 40px;">
+  <h2>Yoqtirgan raqamingiz?</h2>
+  <input id="raqam" type="number">
+  <button onclick="tekshir()">Yuborish</button>
+  <p id="javob"></p>
+
+  <script>
+    function tekshir() {
+      let answer = document.getElementById("raqam").value;
+      let matn;
+      if (answer == 7) {
+        matn = "Juda ham chiroyli raqam!";
+      } else if (answer == 10) {
+        matn = "Menimcha, siz Messining muxlisisiz";
+      } else {
+        matn = "Menga ham " + answer + " yoqadi";
+      }
+      document.getElementById("javob").textContent = matn;
+    }
+  </script>
+</body>
+</html>
